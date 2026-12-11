@@ -91,7 +91,5 @@ The project integrated large- scale data processing, business intelligence, mach
 **Author**
  * Data Engineering | Machine Learning | Generative AI | Databricks  
 
-## Screenshots
 
-olist-ecommerce-intelligence/blob/main/agent_output%202.png
    
