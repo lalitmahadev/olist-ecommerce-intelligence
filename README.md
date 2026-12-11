@@ -91,5 +91,9 @@ The project integrated large- scale data processing, business intelligence, mach
 **Author**
  * Data Engineering | Machine Learning | Generative AI | Databricks  
 
+## Screenshots
 
+![Dashboard](docs/screenshots/dashboard.png)
+![Genie answer](docs/screenshots/genie_answer.png)
+![Agent output](docs/screenshots/agent_output2.png)
    
