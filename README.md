@@ -93,7 +93,5 @@ The project integrated large- scale data processing, business intelligence, mach
 
 ## Screenshots
 
-![Dashboard](docs/screenshots/dashboard.png)
-![Genie answer](docs/screenshots/genie_answer.png)
-![Agent output](docs/screenshots/agent_output2.png)
+olist-ecommerce-intelligence/blob/main/agent_output%202.png
    
