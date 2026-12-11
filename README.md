@@ -23,7 +23,7 @@ The project integrated large- scale data processing, business intelligence, mach
   * customer review RAG system
   * Multi- tool Ai analytics
  
-**  Project Modules** :
+**Project Modules** :
   1. Data Engineering :
      * Ingested nine olist source datasets.
      * implemented Bronze, Silver and Gold layers.
@@ -52,4 +52,44 @@ The project integrated large- scale data processing, business intelligence, mach
       * Generated 384 - dimensional embedding.
       * use multilingual sentence transformation.
       * implemented similarity - base retrieval
-      * connected retrieved reviews to  
+      * connected retrieved reviews to  to a databricks hosted LLM
+      * Generate english answers with review citations.
+    
+  5. AI agent :
+     * Built a miulti tool data analytics agent with three tool
+      * SQL tool - queries gold analytical tables.
+      * Prediction toll - evaluates late- delivery risk
+      * Review searching tool - retrieves relevant customer feedback
+    
+     the agent select tools according to the business questions and combines there results into an answer.
+
+**Key Documents :**
+  * identify state with the highest late delivery rates
+  * Estimate delivery risk for a given order
+  * Analyze revenue by product category
+  * Retrieve customer complaint from review data
+  * Combine SQL analytics and customer feedback in one agent response
+
+**Project result :**
+ * 37034 customers review embedded.
+ * 384  dimensional embedding vectors
+ * 9 original source datasets
+ * End -to End bronze , silver and gold processing.
+ * integrated SQL,ML and RAG capabilities in AI agent
+
+**Model evaluation**
+ * Add the verify ROC-AUC, PR-AUC, precision and recall metrics here after final evaluation.
+
+**Repository Structure**
+ * See the notebook , SQL, source code.
+   architecture , dashboard screenshots and reports in their respective folders.
+**Important Notes**
+ * Dataset :  Brazillian olist E- commerce public dataset.
+ * This is portfolio and learning project
+ * Do not include credentials access tokens, customers personal information, or private cloud configuration in the repository.
+ * Model output and business insights should be validated before production use.
+**Author**
+ * Data Engineering | Machine Learning | Generative AI | Databricks  
+
+
+   
