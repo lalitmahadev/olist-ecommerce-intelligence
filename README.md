@@ -86,8 +86,6 @@ The project integrated large- scale data processing, business intelligence, mach
 **Important Notes**
  * Dataset :  Brazillian olist E- commerce public dataset.
  * This is portfolio and learning project
- * Do not include credentials access tokens, customers personal information, or private cloud configuration in the repository.
- * Model output and business insights should be validated before production use.
 **Author**
  * Data Engineering | Machine Learning | Generative AI | Databricks  
 
